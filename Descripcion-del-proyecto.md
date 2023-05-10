@@ -1,0 +1,5 @@
+El proyecto consiste en crear una librería en línea donde los clientes pueden buscar información sobre libros por autor, título o ISBN. Para realizar un pedido, los clientes deben estar registrados y proporcionar información personal, el sitio web permite el registro de usuarios, autenticación de clientes, modificación de libros, búsquedas de libros, confirmación de pedidos y envíos parciales.
+
+El proceso de compra en la librería en línea es seguro y confiable y se requiere que los clientes elijan un nombre de usuario y una clave de autenticación para garantizar la seguridad de las transacciones. Los clientes pueden agregar libros a su carrito de compra y confirmar su pedido después de una verificación de identidad, además el proceso permite opciones de empaquetado y tarjetas de regalo y la empresa enviará correos electrónicos de confirmación de pedido y envío, el objetivo es brindar una experiencia de compra en línea segura y confiable para los clientes.
+
+Realizado por: Jhon Fredy Moran Quetama
