@@ -10,7 +10,7 @@
 
 * RF006_Confirmación_de_pedido: Requerir que los clientes confirmen el pedido antes de completar la transacción.
 
-* RF007_Modificación_de_pedidos : Permitir a los clientes modificar algunos de los item del pedido (eliminar o cambiar cantidad) en un  período de espera de 90 minutos.
+* RF007_Modificación_de_pedidos: Permitir a los clientes modificar algunos de los item del pedido (eliminar o cambiar cantidad) en un  período de espera de 90 minutos.
 
 * RF008_Cancelación_de_pedidos: Permitir que los clientes cancelen pedidos durante el período de espera de 90 minutos.
 
