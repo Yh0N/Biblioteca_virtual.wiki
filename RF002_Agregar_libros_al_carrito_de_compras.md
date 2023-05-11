@@ -37,18 +37,25 @@ HU006:Informacion del pago total del paquete.
 Como usuario deseo saber el subtotal de todos los librso(paquete) que tengo en el carrito de compras para saber cuanto es el total a pagar.
 
 > Criterios de aceptacion
+* El subtotal debe aparecer en pantalla
+* El subtotal tiene que sumar la cantidad de todos los libros en el carrito de compras
 
 HU007:Informacion de la cantidad de libros.
 
 Como usuario deseo saber el subtotal de los libros para saber el precio de la cantidad de libros comprados.
 
 > Criterios de aceptacion
+* El precio tiene que aparecer en pantalla 
+* El precio tiene que sumar la cantidad de libros individuales
 
 HU008:Informacion de el precio del libro.
 
 Como cliente deso ver el precio de cada libro para tenerlo presente a la hora de hacer el pago.
 
 > Criterios de aceptacion
+* El precio debe ser por un libro en unidad
+* El precio tiene que aparecer en pantalla
+
 
 
 
