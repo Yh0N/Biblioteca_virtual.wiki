@@ -107,4 +107,7 @@ Como usuario deseo crear un perfil donde me pidan datos de preferencia de envio 
 
 
 
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/19af91ce-01c3-4743-9e5b-96f22cb9526a)
+
+
 
