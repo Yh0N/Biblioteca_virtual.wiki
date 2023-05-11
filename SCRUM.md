@@ -1,1 +1,7 @@
-Es
+Scrum es un marco de trabajo para la gestión y desarrollo de proyectos complejos, especialmente en el ámbito del desarrollo de software. Se basa en un enfoque ágil para la gestión de proyectos y se enfoca en la entrega de valor al cliente de manera iterativa e incremental.
+
+El equipo de Scrum está compuesto por el propietario del producto (Product Owner), el equipo de desarrollo y el Scrum Master, el propietario del producto es responsable de definir los objetivos y requisitos del proyecto, mientras que el equipo de desarrollo es responsable de diseñar, desarrollar y probar el software. El Scrum Master es responsable de asegurar que se sigan las prácticas y procesos de Scrum y de ayudar al equipo a resolver cualquier obstáculo que surja.
+
+Scrum se divide en sprints, que son períodos cortos de tiempo (generalmente de 2 a 4 semanas) en los que el equipo trabaja en una lista de elementos de trabajo prioritizados llamada "backlog" del producto. Al final de cada sprint, se presenta un incremento del producto potencialmente entregable y se lleva a cabo una reunión retrospectiva para mejorar continuamente el proceso.
+
+Scrum es utilizado por muchas organizaciones de todo el mundo y es conocido por su capacidad para adaptarse rápidamente a los cambios en los requisitos del proyecto y para mejorar la calidad del software entregado.
