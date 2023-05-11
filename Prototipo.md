@@ -1,1 +1,1 @@
-LINK
+https://www.figma.com/proto/bsyReVQrrAkywo5lE7bs5e/Untitled?type=design&node-id=1-17&scaling=contain&page-id=0%3A1&starting-point-node-id=1%3A17
