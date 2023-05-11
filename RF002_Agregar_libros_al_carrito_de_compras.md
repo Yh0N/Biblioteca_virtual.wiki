@@ -40,6 +40,9 @@ Como usuario deseo saber el subtotal de todos los librso(paquete) que tengo en e
 * El subtotal debe aparecer en pantalla
 * El subtotal tiene que sumar la cantidad de todos los libros en el carrito de compras
 
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/6e82b328-8fb1-46c0-9db6-8484160940f7)
+
+
 HU007:Informacion de la cantidad de libros.
 
 Como usuario deseo saber el subtotal de los libros para saber el precio de la cantidad de libros comprados.
@@ -48,6 +51,9 @@ Como usuario deseo saber el subtotal de los libros para saber el precio de la ca
 * El precio tiene que aparecer en pantalla 
 * El precio tiene que sumar la cantidad de libros individuales
 
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/a675f6d9-572d-4abf-a625-5badeea7553d)
+
+
 HU008:Informacion de el precio del libro.
 
 Como cliente deso ver el precio de cada libro para tenerlo presente a la hora de hacer el pago.
@@ -55,6 +61,8 @@ Como cliente deso ver el precio de cada libro para tenerlo presente a la hora de
 > Criterios de aceptacion
 * El precio debe ser por un libro en unidad
 * El precio tiene que aparecer en pantalla
+
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/b4f3bac3-75f4-4058-b37d-64b58c94be62)
 
 
 
