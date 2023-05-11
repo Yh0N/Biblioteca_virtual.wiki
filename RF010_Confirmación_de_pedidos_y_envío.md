@@ -6,6 +6,7 @@ Como usario deseo un correo que me indique para que se pueda confirmar que el en
 * Habrá un correo de confirmación del pedido con los datos del envió
 * La confirmación se enviará a través del correo 
 
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/7b11d93e-9cc3-44b3-8c72-4889b0f6bd8f)
 
 
 
