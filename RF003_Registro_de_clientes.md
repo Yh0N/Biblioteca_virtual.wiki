@@ -104,10 +104,10 @@ HU012:Elegir datos de Preferencia de envio.
 Como usuario deseo crear un perfil donde me pidan datos de preferencia de envio para que sea mas comoda la llegada del paquete.
 
 > Criterios de aceptacion
+* El cliente tiene que escoger una de las opciones que aparecen en pantalla
+* Cuando el cliente escoja una de las opciones que el cliente tiene que presionar el botón de
 
-
-
-![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/19af91ce-01c3-4743-9e5b-96f22cb9526a)
+![image](https://github.com/Yh0N/Biblioteca_virtual/assets/133159832/f136ac03-39d8-487b-9ff3-8eb998644905)
 
 
 
